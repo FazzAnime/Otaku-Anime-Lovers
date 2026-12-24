@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#19091f" />
+  <title>Otaku Anime Lovers — Komunitas Anime</title>
+  <style>
+    :root {
+      --bg: #160817;
+      --pink: #ff3f9d;
+      --purple: #762cff;
+      --text: #fff7ff;
+      --muted: #d9b9df;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; color: var(--text);
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      background:
+        radial-gradient(circle at 12% 38%, #8b145b66, transparent 30%),
+        radial-gradient(circle at 90% 72%, #5422a966, transparent 32%),
+        linear-gradient(145deg, #210a2a, #100713 70%);
+      display: flex; justify-content: center; padding: 18px 14px 34px;
+    }
+    .page { width: min(100%, 720px); text-align: center; }
+    .banner {
+      height: clamp(190px, 42vw, 310px); border-radius: 25px;
+      border: 3px solid #d43aa8; overflow: hidden; position: relative;
+      background:
+        linear-gradient(90deg, #16081755, #16081722),
+        url("banner.jpg") center/cover,
+        linear-gradient(120deg, #462064, #c13d91 48%, #29104b);
+      box-shadow: 0 0 24px #ff2e9b66;
+    }
+    .banner::after {
+      content: "GANTI DENGAN BANNER ANIME"; position: absolute; inset: auto 0 14px;
+      font-size: 11px; letter-spacing: 2px; color: #ffffffaa;
+      text-shadow: 0 2px 8px #000;
+    }
+    .logo {
+      width: 174px; height: 174px; border-radius: 50%; margin: 60px auto 24px;
+      border: 6px solid var(--pink); display: grid; place-items: center;
+      background: url("logo.jpg") center/cover, linear-gradient(135deg, #f35cae, #6325d7);
+      box-shadow: 0 0 25px #ff3f9d99, inset 0 0 20px #ffffff33;
+      position: relative;
+    }
+    .logo span {
+      font-size: 54px; filter: drop-shadow(0 3px 5px #30052c);
+      text-shadow: 0 2px 10px #26052d;
+    }
+    h1 { font-size: clamp(23px, 5vw, 34px); margin: 0 0 8px; line-height: 1.2; }
+    .credit { color: #d6a9e8; font-size: 16px; margin: 0 0 16px; }
+    .tagline { color: #f3d9f0; font-size: 17px; margin: 0 auto; max-width: 520px; }
+    .sparkle { color: #ff5ab0; font-size: 25px; margin: 20px 0 8px; }
+    .join {
+      display: block; margin: 30px auto 18px; width: min(100%, 590px);
+      padding: 17px 20px; border-radius: 999px; color: white; text-decoration: none;
+      font-size: 21px; font-weight: 750;
+      background: linear-gradient(100deg, #d51bdf, #6b18ee);
+      box-shadow: 0 8px 28px #a51be477; transition: transform .18s, filter .18s;
+    }
+    .join:hover { transform: translateY(-2px); filter: brightness(1.12); }
+    .panel {
+      margin: 28px auto 0; padding: 20px; text-align: left; width: min(100%, 590px);
+      border: 1px solid #ff6bb455; border-radius: 20px;
+      background: #220d2bcc; backdrop-filter: blur(8px);
+    }
+    .panel h2 { font-size: 18px; margin: 0 0 12px; color: #ffb4dc; }
+    .panel p, .panel li { color: #ead8eb; line-height: 1.65; }
+    .panel ul { padding-left: 20px; margin: 8px 0 0; }
+    .admin {
+      display: flex; align-items: center; gap: 13px; margin-top: 14px;
+      padding: 12px; border-radius: 15px; background: #ffffff0c;
+    }
+    .avatar {
+      width: 48px; height: 48px; flex: 0 0 48px; border-radius: 50%;
+      display: grid; place-items: center; font-size: 23px;
+      background: linear-gradient(135deg, #ff55aa, #6934e8);
+    }
+    .admin small { display: block; color: var(--muted); margin-top: 3px; }
+    footer { margin-top: 28px; color: #b994c4; font-size: 13px; }
+    @media (max-width: 420px) {
+      .logo { width: 155px; height: 155px; margin-top: 48px; }
+      .tagline { font-size: 15px; }
+      .join { font-size: 19px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <div class="banner" aria-label="Banner komunitas"></div>
+    <div class="logo" aria-label="Logo komunitas"><span>✦</span></div>
+
+    <!-- Ubah nama, kredit, dan deskripsi di bawah ini -->
+    <h1>OTAKU ANIME LOVERS</h1>
+    <p class="credit">© Design by Fazz</p>
+    <p class="tagline">Tempat berkumpul, ngobrol, dan berbagi keseruan seputar anime!</p>
+    <div class="sparkle">✦　✧　✦</div>
+
+    <!-- GANTI URL_GRUP dengan tautan undangan WhatsApp/Telegram -->
+    <a class="join" href="https://chat.whatsapp.com/F7QR0PQk0JZA8GEnIMRI9J?s=cl&p=a&iam=2" target="_blank" rel="noopener">
+      Masuk Grup
+    </a>
+
+    <section class="panel">
+      <h2>🌸 Tentang Grup</h2>
+      <p>Komunitas untuk sesama pecinta anime. Kenalan, diskusi anime, berbagi rekomendasi, dan tetap saling menghargai.</p>
+    </section>
+
+    <section class="panel">
+      <h2>📜 Rules Grup</h2>
+      <ul>
+        <li>Saling menghormati semua member.</li>
+        <li>Dilarang spam, flood, dan mengirim link berbahaya.</li>
+        <li>Hindari hinaan, provokasi, dan konten yang mengganggu.</li>
+        <li>Ikuti arahan admin dan jaga suasana tetap nyaman.</li>
+      </ul>
+    </section>
+
+    <section class="panel">
+      <h2>👑 Admin</h2>
+      <div class="admin">
+        <div class="avatar">✦</div>
+        <div><strong>Fazz</strong><small>Admin Utama</small></div>
+      </div>
+      <!-- Duplikat blok .admin ini kalau ingin menambah admin -->
+    </section>
+
+    <footer>© 2026 Otaku Anime Lovers · Made with ✦</footer>
+  </main>
+</body>
+</html>
